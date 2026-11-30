@@ -25,6 +25,13 @@ Gdy sesja wygaśnie, HA poprosi o ponowne logowanie (Naprawy / Repairs).
 - **Wydatki w tym miesiącu** / **w poprzednim miesiącu** (zł; podział na grupy i kategorie)
 - **Zakupy w tym miesiącu** (liczba paragonów)
 - **Najwięcej na** (grupa z największym wydatkiem w miesiącu; atrybuty = wszystkie grupy)
+- **Wydatki łącznie** i **Łącznie – <grupa>** (Jedzenie, Napoje, Słodycze i przekąski, …) – liczniki rosnące
+  ze wszystkich zebranych paragonów; trafiają do statystyk długoterminowych HA, więc na karcie
+  *statistics-graph* (`stat_types: change`, `period: month`) widać wydatki w każdym miesiącu wg grup (od 0.3.0)
+- **Historia paragonów** (liczba zebranych paragonów; atrybuty: `miesiace` – sumy miesięczne z podziałem
+  na grupy, `ostatnie` – 15 ostatnich paragonów) (od 0.3.0)
+
+Integracja przechowuje do 10 000 paragonów (wcześniej 400), żeby historia służyła do statystyk.
 
 Grupy: Jedzenie, Słodycze i przekąski, Napoje, Alkohol, Chemia i higiena, Apteka i zdrowie, Zabawki i prezenty,
 Szkoła i biuro, Ubrania, Dom i narzędzia, Dla zwierząt, Papierosy, Kaucja, Torby (`categories.py`).
